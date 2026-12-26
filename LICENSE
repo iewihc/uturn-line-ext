@@ -1,0 +1,92 @@
+UTurn Line Extension - Proprietary Software License
+Copyright (c) 2026 iewihc. All rights reserved.
+
+THIS IS NOT FREE SOFTWARE AND IT IS NOT OPEN SOURCE.
+
+The source code, compiled or obfuscated scripts, documentation, and all other
+files in this repository (the "Software") are proprietary to iewihc (the
+"Copyright Holder"). The Software is publicly reachable only so that Authorized
+Users can install and update it. Public availability is not a license, a
+waiver, or a dedication to the public domain.
+
+1. NO USE WITHOUT PERMISSION
+   No right to use, copy, or modify the Software is granted except as stated in
+   Section 2 or in a prior written agreement with the Copyright Holder.
+   Silence, or the absence of a reply to a request, is not permission.
+
+2. AUTHORIZED USERS
+   A person or organization holding an active account or access key issued by
+   the Copyright Holder for the Software (an "Authorized User") may install and
+   run unmodified copies of it, solely for its own internal dispatch
+   operations and only while that account or key remains active. This permission
+   is limited, revocable, non-exclusive, non-transferable, and may not be
+   sublicensed.
+
+3. FEES
+   The Software is not offered free of charge. Access may be subject to fees
+   set by the Copyright Holder. Being able to download the Software without
+   paying does not entitle anyone to use it.
+
+4. RESTRICTIONS
+   Without the prior written consent of the Copyright Holder, you may not, in
+   whole or in part:
+   a. copy, modify, adapt, translate, rewrite, port, or create derivative works
+      of the Software;
+   b. publish, redistribute, mirror, re-upload, sell, rent, lease, sublicense,
+      or otherwise make the Software available to any third party;
+   c. decompile, deobfuscate, disassemble, or otherwise reverse engineer the
+      Software;
+   d. use the Software, or anything learned from its code, to build or improve
+      a competing or substantially similar product or service;
+   e. bypass, disable, or share any account, access key, or other access
+      control, or access the Software's backend services other than through an
+      unmodified copy of the Software; or
+   f. remove, hide, or alter any copyright, license, or ownership notice.
+
+5. NO AI USE, SCRAPING, OR DATA MINING
+   Without the prior written consent of the Copyright Holder, you may not, and
+   may not allow any person, bot, crawler, agent, or automated system to:
+   a. crawl, scrape, harvest, index, or bulk-download the Software for use in
+      any artificial intelligence or machine learning system;
+   b. use the Software to train, fine-tune, distill, evaluate, or otherwise
+      develop any model, or include it in any dataset, embedding, vector
+      store, or retrieval system;
+   c. submit the Software to an AI tool in order to copy, rewrite, translate,
+      deobfuscate, explain, or reproduce it or its functionality; or
+   d. carry out text and data mining on the Software.
+   The Copyright Holder expressly reserves all rights in the Software,
+   including for text and data mining under Article 4(3) of Directive (EU)
+   2019/790 and any equivalent law. This Section is intended to serve as a
+   machine-readable reservation of rights.
+   Update checks and downloads made by an Authorized User's userscript manager
+   or browser in order to run the Software are not restricted by this Section.
+
+6. TERMINATION
+   Any breach of this License immediately ends all permission to use the
+   Software. You must then stop using it and delete every copy in your
+   possession or control. The Copyright Holder may seek any remedy available by
+   law, including injunctive relief, damages, and takedown requests.
+
+7. THIRD-PARTY COMPONENTS, PLATFORM TERMS, AND APPLICABLE LAW RIGHTS
+   Third-party components remain subject to their own licenses. This License
+   does not limit rights that the hosting platform's terms of service grant to
+   its users, or rights that cannot be waived under applicable law. No other
+   rights are granted by implication.
+
+8. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+9. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE
+   FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS
+   USE.
+
+10. GOVERNING LAW
+   This License is governed by the laws of Taiwan (Republic of China), without
+   regard to conflict of laws rules.
+
+PERMISSION REQUESTS
+   To request a license or written consent, contact the Copyright Holder on
+   GitHub: https://github.com/iewihc
